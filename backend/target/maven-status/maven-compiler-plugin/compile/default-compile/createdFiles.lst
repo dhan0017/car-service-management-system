@@ -1,0 +1,13 @@
+com\csms\repository\CarRepository.class
+com\csms\controller\AuthController.class
+com\csms\entity\Car.class
+com\csms\service\CarService.class
+com\csms\repository\ServiceRequestRepository.class
+com\csms\entity\User.class
+com\csms\entity\ServiceRequest.class
+com\csms\service\AuthService.class
+com\csms\controller\UserController.class
+com\csms\service\ServiceRequestManagementService.class
+com\csms\controller\ServiceRequestController.class
+com\csms\CarServiceManagementApplication.class
+com\csms\repository\UserRepository.class
